@@ -1,0 +1,6 @@
+[submodule "chat_application_web"]
+	path = chat_application_web
+	url = https://github.com/rayalavenky/chat_application_web.git
+[submodule "chat_application_api"]
+	path = chat_application_api
+	url = https://github.com/rayalavenky/chat_application_api.git
